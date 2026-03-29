@@ -1,16 +1,25 @@
-# React + Vite
+# 🍕 Pizzería Mamma Mia! - Hito 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es la primera etapa de una aplicación web para una pizzería, desarrollada con **React** y **Vite**. El objetivo de este hito es construir la interfaz base (Landing Page) utilizando componentes reutilizables y estilos responsivos con **Bootstrap**.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
+- **Navbar dinámico**: Muestra diferentes opciones de navegación según el estado de autenticación (Token).
+- **Header atractivo**: Banner con imagen de fondo y overlay para mejor legibilidad.
+- **Catálogo de Pizzas**: Visualización de productos mediante un array de datos y el método `.map()`.
+- **Componentes Reutilizables**: Implementación de `CardPizza` para mantener un código limpio y escalable.
+- **Diseño Responsivo**: Adaptado para dispositivos móviles, tablets y escritorio.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologías Utilizadas
+- **React.js**: Biblioteca principal para la interfaz.
+- **Vite**: Herramienta de construcción rápida para el desarrollo.
+- **Bootstrap 5**: Framework de CSS para el diseño y la grilla responsiva.
+- **JavaScript (ES6+)**: Lógica de renderizado y manipulación de datos.
 
-## React Compiler
+## 📸  Captura de Pantalla de Proyecto 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img width="702" height="668" alt="image" src="https://github.com/user-attachments/assets/f993af96-c8b2-4262-a096-7661a4640836" />
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## ✨ Autora 
+Ariadna Jara Delgado - Desafio Latam 2026 
