@@ -1,6 +1,6 @@
 # 🍕 Pizzería Mamma Mia! - Hito 1
 
-Este proyecto es la primera etapa de una aplicación web para una pizzería, desarrollada con **React** y **Vite**. El objetivo de este hito es construir la interfaz base (Landing Page) utilizando componentes reutilizables y estilos responsivos con **Bootstrap**.
+Este proyecto es la primera etapa de una aplicación web para una pizzería, desarrollada con **React** y **Vite**. 
 
 ## 🚀 Funcionalidades
 - **Navbar dinámico**: Muestra diferentes opciones de navegación según el estado de autenticación (Token).
